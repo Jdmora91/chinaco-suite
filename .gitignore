@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.log
+tmp/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+build_chinaco_pdfs.py
+qa_pdf_text.py
+output/pdf/chinaco_son_menu_piloto.pdf
+output/pdf/chinaco_son_plan_maestro.pdf
+output/pdf/chinaco_son_recetario_salsas.pdf
